@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For You Vikhaa </title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    min-height:100vh;
+    overflow-x:hidden;
+    font-family:Arial,sans-serif;
+    background:linear-gradient(135deg,#ff0080,#ff4da6,#ff80bf);
+    color:white;
+    text-align:center;
+}
+
+.container{
+    max-width:700px;
+    margin:auto;
+    padding:60px 20px;
+    animation:fadeIn 2s ease;
+}
+
+h1{
+    font-size:42px;
+    margin-bottom:10px;
+    text-shadow:0 0 10px white,
+                0 0 20px white,
+                0 0 40px #ff66cc;
+}
+
+.from{
+    font-size:18px;
+    margin-bottom:25px;
+    color:#ffe6f2;
+}
+
+.message{
+    background:rgba(255,255,255,0.12);
+    backdrop-filter:blur(10px);
+    padding:20px;
+    border-radius:20px;
+    line-height:1.8;
+    margin-bottom:25px;
+    box-shadow:0 0 20px rgba(255,255,255,0.2);
+}
+
+.heart{
+    font-size:70px;
+    animation:pulse 1.2s infinite;
+}
+
+.thankyou{
+    font-size:32px;
+    margin-top:20px;
+    font-weight:bold;
+    color:#fff700;
+    text-shadow:0 0 10px #fff700,
+                0 0 20px #fff700,
+                0 0 40px #fff700;
+}
+
+.footer{
+    margin-top:25px;
+    background:rgba(255,255,255,0.12);
+    backdrop-filter:blur(10px);
+    padding:20px;
+    border-radius:20px;
+    line-height:1.8;
+}
+
+.floating{
+    position:fixed;
+    top:-20px;
+    font-size:22px;
+    animation:fall linear forwards;
+    pointer-events:none;
+}
+
+@keyframes pulse{
+    0%{transform:scale(1);}
+    50%{transform:scale(1.2);}
+    100%{transform:scale(1);}
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes fall{
+    to{
+        transform:translateY(110vh);
+        opacity:0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>To : Davikha Rafani Setyaningrum️ </h1>
+
+    <div class="from">
+        From : Radityaadrmwn
+    </div>
+
+    <div class="message">
+        Haii vikhaa,
+
+        ada satu hal yang mau aku sampein ke kamu vik
+
+        makasih yaa karena sudah hadir dan memberikan warna selama masa-masa JHS kemarin. terima kasih juga karena sudah menjadi salah satu alasan aku semangat dateng ke sekolah dan belajar selama tiga tahun kemarin vik sampai sampai absen teruss.😸
+
+        terima kasih juga vik karna udah ngajarin banyak hal baik, memotivasi, dan juga ngajarin untuk tidak berbuat nakal di masa smp kemarin walaupun tetep cabut aku hehehe..
+
+        aku juga mau minta maaf kalau sering bangett bikin kesalahan atau kekecewaan selama di netic ini vik..
+    </div>
+
+    <div class="heart">❤</div>
+
+    <div class="thankyou">
+        THANK YOU VIKHAA!!
+    </div>
+
+    <div class="footer">
+        mungkin website ini sederhana banget vik, tapi aku harap kamu bisa memaklumi dan memaafkan segala kesalahan aku semasa di kelas 7,8 dan juga di kelas 9  kemarin🙏
+
+        semoga kamu sehat selalu, bahagia di sekolahan baru kamu dan jadi murid ber prestasi di bidang akademik/non akademik vik you are smart!!!👾 
+
+        tetep semangat belajar yaa vik Jangan lupa jaga kesehatan dan semoga semua cita-cita kamu tercapai terus bisa kuliah di UI juga nantii.
+
+        sampai ketemu lagii nanti vik.. jangan sombong sombong yaa kalau ketemu🌫️
+
+    </div>
+
+</div>
+
+<script>
+function createHeart(){
+    const heart=document.createElement("div");
+    heart.classList.add("floating");
+
+    const icons=["�"","😸","👾","?"","�"];
+    heart.innerHTML=icons[Math.floor(Math.random()*icons.length)];
+
+    heart.style.left=Math.random()*100+"vw";
+    heart.style.animationDuration=(Math.random()*3+3)+"s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(()=>{
+        heart.remove();
+    },6000);
+}
+
+setInterval(createHeart,250);
+</script>
+
+</body>
+</html>
